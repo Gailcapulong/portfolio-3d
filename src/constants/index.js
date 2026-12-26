@@ -82,7 +82,7 @@ export const projects = [
     id: 1,
     name: "Northwind E-commerce",
     description:
-      "A multi-categorized online features electronics, appliance, gaming peripheral with special offers",
+      "A multi-categorized online feature electronics, appliance, gaming peripheral with special offers",
     href: "https://northwind-store-i387.onrender.com",
     image: "/assets/projects/NW.png",
     bgImage: "/assets/backgrounds/blanket.jpg",
